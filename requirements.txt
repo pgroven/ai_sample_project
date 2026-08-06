@@ -1,0 +1,18 @@
+# Core
+openai>=1.99,<3.0
+pydantic>=2.7,<3.0
+python-dotenv>=1.0
+
+# Search + scraping
+tavily-python>=0.5
+requests>=2.31
+beautifulsoup4>=4.12
+trafilatura>=1.12          # main-content extraction; falls back to bs4 if absent
+lxml>=5.0                  # parser backend for trafilatura
+
+# Retrieval (module 08). Optional: SourceIndex degrades to keyword search
+# automatically if this fails to install.
+chromadb>=0.5
+
+# UI
+streamlit>=1.36
