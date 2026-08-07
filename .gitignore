@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/*.md
+.chroma/
+.DS_Store
+.vscode/
+.streamlit/
